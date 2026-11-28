@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "file": "mech-base-farm-exp-mx0ny1ur.json",
+   "name": "mech base farm exp",
+   "hash": "db825212e2eefb3b",
+   "map": "Wretched Front",
+   "difficulty": "Easy",
+   "mode": "hardcore",
+   "towers": [
+    "Farm",
+    "Crook Boss",
+    "EvolvedMechaBase"
+   ],
+   "actions": 73,
+   "author": "Valera12314",
+   "ts": "2026-11-28T17:07:27.075Z",
+   "stars": 0,
+   "raters": []
+  },
+  {
    "file": "gpyro-mecha-base-xp-farm-hc-mx03lfir.json",
    "name": "Gpyro Mecha Base xp farm HC",
    "hash": "428a6861d4991933",
