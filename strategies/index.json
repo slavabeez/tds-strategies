@@ -36,8 +36,10 @@
    "actions": 42,
    "author": "Valera12314",
    "ts": "2026-11-28T18:07:44.039Z",
-   "stars": 0,
-   "raters": [],
+   "stars": 1,
+   "raters": [
+    "d3f21c7003"
+   ],
    "earn": {
     "rate": 245,
     "cur": "gem",
