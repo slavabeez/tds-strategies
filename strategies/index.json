@@ -16,7 +16,13 @@
    "author": "absolutsall",
    "ts": "2026-11-28T07:37:45.939Z",
    "stars": 0,
-   "raters": []
+   "raters": [],
+   "earn": {
+    "rate": 533,
+    "cur": "gem",
+    "win": false,
+    "seconds": 250
+   }
   },
   {
    "file": "hc-gpyro-farm-military-mwzxeh2o.json",
