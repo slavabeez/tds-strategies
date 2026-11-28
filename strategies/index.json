@@ -18,7 +18,13 @@
    "stars": 1,
    "raters": [
     "1bd23dd8b8"
-   ]
+   ],
+   "earn": {
+    "rate": 245,
+    "cur": "gem",
+    "win": false,
+    "seconds": 176
+   }
   },
   {
    "file": "mech-base-farm-exp-mx0ny1ur.json",
