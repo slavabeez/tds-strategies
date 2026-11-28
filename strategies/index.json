@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "file": "farm-solo-monet-mx0r7gy9.json",
+   "name": "фарм соло монет",
+   "hash": "ef0f6abee4fa8a54",
+   "map": "Lay By",
+   "difficulty": "Easy",
+   "mode": "survival",
+   "towers": [
+    "Militant"
+   ],
+   "actions": 103,
+   "author": "DANiil070714545dd",
+   "ts": "2026-11-28T18:38:45.393Z",
+   "stars": 0,
+   "raters": [],
+   "own": [
+    "a9c28dcf18b4fdb8",
+    "402ec4ecdd6e6f92"
+   ],
+   "autoSkip": true
+  },
+  {
    "file": "mecha-base-exp-farm-v2-mx0q3kpz.json",
    "name": "Mecha base exp farm v2",
    "hash": "46aac16f9c131f00",
