@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "file": "farm-133-gemov-mx0s9z7l.json",
+   "name": "фарм 133 гемов!",
+   "hash": "7aef458180551105",
+   "map": "Wretched Front",
+   "difficulty": "Easy",
+   "mode": "hardcore",
+   "towers": [
+    "Farm",
+    "Boomerang",
+    "Freezer",
+    "Crook Boss"
+   ],
+   "actions": 93,
+   "author": "DANiil070714545dd",
+   "ts": "2026-11-28T19:08:41.985Z",
+   "stars": 0,
+   "raters": [],
+   "own": [
+    "a9c28dcf18b4fdb8",
+    "402ec4ecdd6e6f92"
+   ],
+   "autoSkip": true
+  },
+  {
    "file": "farm-solo-monet-mx0r7gy9.json",
    "name": "фарм соло монет",
    "hash": "ef0f6abee4fa8a54",
