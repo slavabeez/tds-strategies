@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "file": "mecha-base-exp-farm-v2-mx0q3kpz.json",
+   "name": "Mecha base exp farm v2",
+   "hash": "46aac16f9c131f00",
+   "map": "Wretched Front",
+   "difficulty": "Easy",
+   "mode": "hardcore",
+   "towers": [
+    "Farm",
+    "Crook Boss",
+    "EvolvedMechaBase"
+   ],
+   "actions": 42,
+   "author": "Valera12314",
+   "ts": "2026-11-28T18:07:44.039Z",
+   "stars": 0,
+   "raters": []
+  },
+  {
    "file": "mech-base-farm-exp-mx0ny1ur.json",
    "name": "mech base farm exp",
    "hash": "db825212e2eefb3b",
