@@ -181,34 +181,6 @@
    "raters": []
   },
   {
-   "file": "krutoy-farm-gems-mvy1phfm.json",
-   "name": "крутой фарм гемс",
-   "hash": "60604ac35698a34b",
-   "map": "Wretched Front",
-   "difficulty": "Easy",
-   "mode": "hardcore",
-   "towers": [
-    "Farm",
-    "Boomerang",
-    "Freezer",
-    "Scout",
-    "Crook Boss"
-   ],
-   "actions": 113,
-   "author": "absolutsall",
-   "ts": "2026-11-01T16:29:41.122Z",
-   "stars": 1,
-   "raters": [
-    "9d2bdf75b3"
-   ],
-   "earn": {
-    "rate": 1071,
-    "cur": "gem",
-    "win": false,
-    "seconds": 447
-   }
-  },
-  {
    "file": "horoshiy-farm-gemov-opyt-na-skauta-mvy0oq19.json",
    "name": "хороший фарм гемов + опыт на скаута",
    "hash": "6308801a236c3839",
