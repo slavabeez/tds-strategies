@@ -261,32 +261,6 @@
    }
   },
   {
-   "file": "137gems-solo-5m-14s-mvxvsgey.json",
-   "name": "137gems solo 5m 14s",
-   "hash": "33851c6a234679ae",
-   "map": "Wretched Front",
-   "difficulty": "Easy",
-   "mode": "hardcore",
-   "towers": [
-    "Farm",
-    "Boomerang",
-    "Freezer",
-    "Crook Boss",
-    "Minigunner"
-   ],
-   "actions": 187,
-   "author": "absolutsall",
-   "ts": "2026-11-01T13:44:02.074Z",
-   "stars": 0,
-   "raters": [],
-   "earn": {
-    "rate": 1078,
-    "cur": "gem",
-    "win": false,
-    "seconds": 424
-   }
-  },
-  {
    "file": "frost-12m-37s-mv1w7o4w.json",
    "name": "frost 12m 37s",
    "hash": "55ac4c48de441f99",
