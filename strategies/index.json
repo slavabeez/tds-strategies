@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "file": "farm-monet-mx1ujvvr.json",
+   "name": "farm monet))",
+   "hash": "e38a0c1e01537552",
+   "map": "Gilded Path",
+   "difficulty": "Easy",
+   "mode": "survival",
+   "towers": [
+    "Soldier",
+    "Shotgunner"
+   ],
+   "actions": 60,
+   "author": "DANiil070714545dd",
+   "ts": "2026-11-29T13:00:09.639Z",
+   "stars": 0,
+   "raters": [],
+   "own": [
+    "a9c28dcf18b4fdb8",
+    "402ec4ecdd6e6f92"
+   ],
+   "autoSkip": true
+  },
+  {
    "file": "mech-base-farm-v2-mx1quz11.json",
    "name": "Mech base farm v2",
    "hash": "56fb65817367ad89",
