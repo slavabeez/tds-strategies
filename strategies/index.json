@@ -54,7 +54,13 @@
     "935e88d220dbdaba",
     "3abeec22e3f96b30"
    ],
-   "autoSkip": false
+   "autoSkip": false,
+   "earn": {
+    "rate": 3984,
+    "cur": "coin",
+    "win": true,
+    "seconds": 1220
+   }
   },
   {
    "file": "farm-133-gemov-mx0s9z7l.json",
