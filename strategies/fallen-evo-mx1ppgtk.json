@@ -8,11 +8,11 @@
   "Minigunner"
  ],
  "createdAt": 1795949067,
- "difficulty": "",
+ "difficulty": "Fallen",
  "currency": "",
  "version": 1,
  "autoSkip": false,
- "mode": "",
+ "mode": "survival",
  "actions": [
   {
    "cost": 250,
