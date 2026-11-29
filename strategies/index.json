@@ -22,7 +22,13 @@
     "a9c28dcf18b4fdb8",
     "402ec4ecdd6e6f92"
    ],
-   "autoSkip": true
+   "autoSkip": true,
+   "earn": {
+    "rate": 262,
+    "cur": "gem",
+    "win": false,
+    "seconds": 165
+   }
   },
   {
    "file": "farm-solo-monet-mx0r7gy9.json",
