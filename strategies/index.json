@@ -46,32 +46,6 @@
    "autoSkip": true
   },
   {
-   "file": "mecha-base-exp-farm-v2-mx0q3kpz.json",
-   "name": "Mecha base exp farm v2",
-   "hash": "46aac16f9c131f00",
-   "map": "Wretched Front",
-   "difficulty": "Easy",
-   "mode": "hardcore",
-   "towers": [
-    "Farm",
-    "Crook Boss",
-    "EvolvedMechaBase"
-   ],
-   "actions": 42,
-   "author": "Valera12314",
-   "ts": "2026-11-28T18:07:44.039Z",
-   "stars": 1,
-   "raters": [
-    "d3f21c7003"
-   ],
-   "earn": {
-    "rate": 245,
-    "cur": "gem",
-    "win": false,
-    "seconds": 176
-   }
-  },
-  {
    "file": "molten-solo-jug-x-king-farm-mwxs7ns9.json",
    "name": "Molten solo  jug x king farm",
    "hash": "7891fd289fd6534d",
