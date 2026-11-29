@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "file": "mech-base-farm-v2-mx1qn23o.json",
+   "name": "Mech base farm v2",
+   "hash": "56fb65817367ad89",
+   "map": "Wretched Front",
+   "difficulty": "Easy",
+   "mode": "hardcore",
+   "towers": [
+    "Farm",
+    "Boomerang",
+    "Freezer",
+    "Crook Boss",
+    "EvolvedMechaBase"
+   ],
+   "actions": 79,
+   "author": "Valera12314",
+   "ts": "2026-11-29T11:10:39.204Z",
+   "stars": 0,
+   "raters": [],
+   "own": [
+    "b544d5d60e70bd06",
+    "cfe52f425c75ce12"
+   ],
+   "autoSkip": true,
+   "earn": {
+    "rate": 1054,
+    "cur": "gem",
+    "win": false,
+    "seconds": 468
+   }
+  },
+  {
    "file": "fallen-evo-mx1ppgtk.json",
    "name": "Fallen Evo",
    "hash": "d85db5c38125f365",
