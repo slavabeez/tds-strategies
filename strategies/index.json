@@ -153,7 +153,13 @@
    "author": "andftewREAL",
    "ts": "2026-11-26T16:43:35.337Z",
    "stars": 0,
-   "raters": []
+   "raters": [],
+   "earn": {
+    "rate": 2060,
+    "cur": "coin",
+    "win": false,
+    "seconds": 961
+   }
   },
   {
    "file": "frozen-solo-mwtdvoda.json",
