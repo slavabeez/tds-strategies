@@ -1,0 +1,466 @@
+{
+ "map": "Lay By",
+ "towers": [
+  "Trapper",
+  "Gatling Gun",
+  "Hacker"
+ ],
+ "createdAt": 1796158436,
+ "difficulty": "Easy",
+ "currency": "money",
+ "version": 1,
+ "autoSkip": false,
+ "request": {
+  "difficulty": "Easy",
+  "mode": "survival",
+  "count": 1
+ },
+ "mode": "survival",
+ "actions": [
+  {
+   "cost": 500,
+   "rot": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -0.9999998807907104,
+    0,
+    1,
+    0,
+    0.9999998807907104,
+    0,
+    0
+   ],
+   "tower": "Trapper",
+   "y": 243,
+   "wave": 1,
+   "z": 173.59268188476562,
+   "t": "place",
+   "x": -3.21187162399292,
+   "dt": 0.8,
+   "cash": 726
+  },
+  {
+   "idx": 1,
+   "wave": 2,
+   "cost": 500,
+   "t": "upgrade",
+   "cash": 785,
+   "dt": 23.3
+  },
+  {
+   "cost": 500,
+   "rot": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -0.9999998807907104,
+    0,
+    1,
+    0,
+    0.9999998807907104,
+    0,
+    0
+   ],
+   "tower": "Trapper",
+   "y": 243,
+   "wave": 4,
+   "z": 166.1414031982422,
+   "t": "place",
+   "x": -3.207573890686035,
+   "dt": 0.7,
+   "cash": 832
+  },
+  {
+   "idx": 2,
+   "wave": 4,
+   "cost": 500,
+   "t": "upgrade",
+   "cash": 1016,
+   "dt": 22.2
+  },
+  {
+   "cost": 5250,
+   "rot": [
+    0,
+    0,
+    0,
+    -0.9999998807907104,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    -0.9999998807907104
+   ],
+   "tower": "Gatling Gun",
+   "y": 243,
+   "wave": 9,
+   "z": 150.88523864746094,
+   "t": "place",
+   "x": 0.07929325103759766,
+   "dt": 17.7,
+   "cash": 5256
+  },
+  {
+   "idx": 3,
+   "wave": 10,
+   "name": "FPS",
+   "t": "ability",
+   "cash": 1546,
+   "dt": 1.6
+  },
+  {
+   "idx": 3,
+   "wave": 10,
+   "name": "FPS",
+   "t": "ability",
+   "cash": 1792,
+   "dt": 12
+  },
+  {
+   "idx": 3,
+   "wave": 10,
+   "name": "FPS",
+   "t": "ability",
+   "cash": 1792,
+   "dt": 20.8
+  },
+  {
+   "idx": 3,
+   "wave": 11,
+   "cost": 3000,
+   "t": "upgrade",
+   "cash": 5894,
+   "dt": 22.5
+  },
+  {
+   "idx": 3,
+   "wave": 12,
+   "name": "FPS",
+   "t": "ability",
+   "cash": 3029,
+   "dt": 12.4
+  },
+  {
+   "idx": 3,
+   "wave": 13,
+   "cost": 7500,
+   "t": "upgrade",
+   "cash": 8427,
+   "dt": 21.5
+  },
+  {
+   "idx": 3,
+   "wave": 13,
+   "name": "FPS",
+   "t": "ability",
+   "cash": 927,
+   "dt": 23
+  },
+  {
+   "idx": 3,
+   "wave": 17,
+   "name": "FPS",
+   "t": "ability",
+   "cash": 13107,
+   "dt": 4.1
+  },
+  {
+   "idx": 3,
+   "wave": 18,
+   "cost": 15000,
+   "t": "upgrade",
+   "cash": 18422,
+   "dt": 4.6
+  },
+  {
+   "idx": 3,
+   "wave": 18,
+   "name": "FPS",
+   "t": "ability",
+   "cash": 4872,
+   "dt": 16.9
+  },
+  {
+   "cost": 8862,
+   "rot": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "tower": "Hacker",
+   "y": 242.99998474121094,
+   "wave": 20,
+   "z": 268.06280517578125,
+   "t": "place",
+   "x": 3.097384452819824,
+   "dt": 3.9,
+   "cash": 16376
+  },
+  {
+   "idx": 4,
+   "wave": 20,
+   "cost": 125,
+   "t": "upgrade",
+   "cash": 15476,
+   "dt": 4.4
+  },
+  {
+   "idx": 4,
+   "wave": 20,
+   "cost": 1337,
+   "t": "upgrade",
+   "cash": 15370,
+   "dt": 4.6
+  },
+  {
+   "idx": 4,
+   "wave": 20,
+   "cost": 6500,
+   "t": "upgrade",
+   "cash": 14297,
+   "dt": 4.8
+  },
+  {
+   "cost": 2361,
+   "rot": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "tower": "Hacker",
+   "y": 242.99998474121094,
+   "wave": 20,
+   "z": 278.17388916015625,
+   "t": "place",
+   "x": -3.020495891571045,
+   "dt": 6.7,
+   "cash": 7514
+  },
+  {
+   "idx": 5,
+   "wave": 20,
+   "cost": 125,
+   "t": "upgrade",
+   "cash": 6614,
+   "dt": 7.3
+  },
+  {
+   "idx": 5,
+   "wave": 20,
+   "cost": 1337,
+   "t": "upgrade",
+   "cash": 6520,
+   "dt": 7.5
+  },
+  {
+   "idx": 3,
+   "wave": 20,
+   "name": "FPS",
+   "t": "ability",
+   "cash": 5784,
+   "dt": 9.4
+  },
+  {
+   "idx": 3,
+   "wave": 20,
+   "name": "FPS",
+   "t": "ability",
+   "cash": 16405,
+   "dt": 72.4
+  },
+  {
+   "idx": 5,
+   "wave": 20,
+   "cost": 6500,
+   "t": "upgrade",
+   "cash": 16405,
+   "dt": 74.2
+  },
+  {
+   "idx": 4,
+   "wave": 20,
+   "name": "Hologram Tower",
+   "t": "ability",
+   "cash": 9905,
+   "dt": 79.7
+  },
+  {
+   "idx": 4,
+   "wave": 20,
+   "name": "Hologram Tower",
+   "t": "ability",
+   "cash": 9905,
+   "dt": 80
+  },
+  {
+   "idx": 4,
+   "wave": 20,
+   "name": "Hologram Tower",
+   "t": "ability",
+   "cash": 9905,
+   "dt": 80.2
+  },
+  {
+   "idx": 4,
+   "wave": 20,
+   "name": "Hologram Tower",
+   "t": "ability",
+   "cash": 9905,
+   "dt": 81.1
+  },
+  {
+   "idx": 4,
+   "wave": 20,
+   "name": "Hologram Tower",
+   "t": "ability",
+   "cash": 9905,
+   "dt": 83.6
+  },
+  {
+   "idx": 3,
+   "wave": 20,
+   "name": "FPS",
+   "t": "ability",
+   "cash": 9905,
+   "dt": 84.1
+  },
+  {
+   "idx": 4,
+   "wave": 20,
+   "name": "Hologram Tower",
+   "t": "ability",
+   "cash": 11903,
+   "dt": 87.4
+  },
+  {
+   "idx": 4,
+   "wave": 20,
+   "name": "Hologram Tower",
+   "t": "ability",
+   "cash": 11905,
+   "dt": 90.2
+  },
+  {
+   "idx": 4,
+   "wave": 20,
+   "name": "Hologram Tower",
+   "t": "ability",
+   "cash": 11905,
+   "dt": 90.8
+  },
+  {
+   "idx": 4,
+   "wave": 20,
+   "name": "Hologram Tower",
+   "t": "ability",
+   "cash": 11905,
+   "dt": 91.4
+  },
+  {
+   "idx": 3,
+   "wave": 20,
+   "name": "FPS",
+   "t": "ability",
+   "cash": 11905,
+   "dt": 91.7
+  },
+  {
+   "idx": 4,
+   "wave": 20,
+   "name": "Hologram Tower",
+   "t": "ability",
+   "cash": 11905,
+   "dt": 93.2
+  },
+  {
+   "idx": 4,
+   "wave": 20,
+   "name": "Hologram Tower",
+   "t": "ability",
+   "cash": 11905,
+   "dt": 93.8
+  },
+  {
+   "idx": 3,
+   "wave": 20,
+   "name": "FPS",
+   "t": "ability",
+   "cash": 11905,
+   "dt": 94.8
+  },
+  {
+   "idx": 4,
+   "wave": 20,
+   "name": "Hologram Tower",
+   "t": "ability",
+   "cash": 19905,
+   "dt": 119.8
+  },
+  {
+   "idx": 4,
+   "wave": 20,
+   "t": "sell",
+   "cash": 19905,
+   "dt": 120.7
+  },
+  {
+   "idx": 5,
+   "wave": 20,
+   "t": "sell",
+   "cash": 24985,
+   "dt": 121.9
+  },
+  {
+   "idx": 1,
+   "wave": 20,
+   "t": "sell",
+   "cash": 32065,
+   "dt": 126.3
+  },
+  {
+   "idx": 3,
+   "wave": 20,
+   "cost": 32500,
+   "t": "upgrade",
+   "cash": 32638,
+   "dt": 128
+  },
+  {
+   "idx": 3,
+   "wave": 20,
+   "name": "FPS",
+   "t": "ability",
+   "cash": 138,
+   "dt": 129
+  }
+ ],
+ "name": "Olo",
+ "author": "DANiil070714545dd",
+ "uploadedAt": "2026-12-01T20:54:00.892Z"
+}
