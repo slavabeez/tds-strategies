@@ -1,0 +1,1147 @@
+{
+ "map": "Crossroads",
+ "towers": [
+  "Boomerang",
+  "Cowboy",
+  "Military Base",
+  "EvolvedKingpin",
+  "EvolvedJuggernaut"
+ ],
+ "createdAt": 1796225122,
+ "difficulty": "Molten",
+ "currency": "money",
+ "version": 1,
+ "autoSkip": true,
+ "request": {
+  "difficulty": "Molten",
+  "mode": "survival",
+  "count": 1
+ },
+ "mode": "survival",
+ "actions": [
+  {
+   "cash": 13871,
+   "t": "skip",
+   "wave": 23,
+   "dt": 46.6
+  },
+  {
+   "cost": 550,
+   "rot": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "tower": "Boomerang",
+   "y": 0.9999995231628418,
+   "wave": 0,
+   "prep": true,
+   "z": 2.76126766204834,
+   "t": "place",
+   "x": 2.603102684020996,
+   "dt": 0,
+   "cash": 750
+  },
+  {
+   "cost": 600,
+   "rot": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "tower": "Cowboy",
+   "y": 0.9999990463256836,
+   "wave": 1,
+   "z": 5.53471565246582,
+   "t": "place",
+   "x": 2.7600555419921875,
+   "dt": 17.4,
+   "cash": 617
+  },
+  {
+   "idx": 1,
+   "wave": 2,
+   "cost": 400,
+   "t": "upgrade",
+   "cash": 471,
+   "dt": 17.4
+  },
+  {
+   "idx": 2,
+   "wave": 2,
+   "cost": 200,
+   "t": "upgrade",
+   "cash": 210,
+   "dt": 19.5
+  },
+  {
+   "cost": 600,
+   "rot": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "tower": "Cowboy",
+   "y": 0.9999995231628418,
+   "wave": 3,
+   "z": 2.5511655807495117,
+   "t": "place",
+   "x": 5.400164604187012,
+   "dt": 21.8,
+   "cash": 778
+  },
+  {
+   "idx": 3,
+   "wave": 4,
+   "cost": 200,
+   "t": "upgrade",
+   "cash": 208,
+   "dt": 7.7
+  },
+  {
+   "cost": 800,
+   "rot": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "tower": "Cowboy",
+   "y": 0.9999991059303284,
+   "wave": 4,
+   "z": 5.187455177307129,
+   "t": "place",
+   "x": 5.2808756828308105,
+   "dt": 16.4,
+   "cash": 911
+  },
+  {
+   "idx": 4,
+   "wave": 4,
+   "cost": 200,
+   "t": "upgrade",
+   "cash": 311,
+   "dt": 17.3
+  },
+  {
+   "idx": 1,
+   "wave": 5,
+   "cost": 750,
+   "t": "upgrade",
+   "cash": 1376,
+   "dt": 23.3
+  },
+  {
+   "cost": 1400,
+   "rot": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "tower": "Military Base",
+   "y": 0.9999949336051941,
+   "wave": 6,
+   "z": 30.932889938354492,
+   "t": "place",
+   "x": 12.921669006347656,
+   "dt": 25.5,
+   "cash": 1960
+  },
+  {
+   "idx": 4,
+   "wave": 7,
+   "cost": 650,
+   "t": "upgrade",
+   "cash": 696,
+   "dt": 9.4
+  },
+  {
+   "idx": 1,
+   "wave": 8,
+   "cost": 2500,
+   "t": "upgrade",
+   "cash": 3028,
+   "dt": 23
+  },
+  {
+   "idx": 5,
+   "wave": 9,
+   "cost": 750,
+   "t": "upgrade",
+   "cash": 833,
+   "dt": 12
+  },
+  {
+   "cost": 1400,
+   "rot": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "tower": "Military Base",
+   "y": 0.9999955892562866,
+   "wave": 9,
+   "z": 26.82322883605957,
+   "t": "place",
+   "x": 9.545528411865234,
+   "dt": 23.3,
+   "cash": 1736
+  },
+  {
+   "idx": 6,
+   "wave": 10,
+   "cost": 750,
+   "t": "upgrade",
+   "cash": 859,
+   "dt": 12.4
+  },
+  {
+   "cost": 1399,
+   "rot": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "tower": "Military Base",
+   "y": 0.9999956488609314,
+   "wave": 10,
+   "z": 26.569087982177734,
+   "t": "place",
+   "x": 14.319783210754395,
+   "dt": 20.8,
+   "cash": 1950
+  },
+  {
+   "idx": 4,
+   "wave": 12,
+   "cost": 2400,
+   "t": "upgrade",
+   "cash": 2501,
+   "dt": 3.3
+  },
+  {
+   "cost": 628,
+   "rot": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "tower": "Cowboy",
+   "y": 0.9999987483024597,
+   "wave": 12,
+   "z": 7.644911766052246,
+   "t": "place",
+   "x": 4.299640655517578,
+   "dt": 15.8,
+   "cash": 811
+  },
+  {
+   "idx": 8,
+   "wave": 12,
+   "cost": 200,
+   "t": "upgrade",
+   "cash": 381,
+   "dt": 17.7
+  },
+  {
+   "idx": 8,
+   "wave": 12,
+   "cost": 650,
+   "t": "upgrade",
+   "cash": 726,
+   "dt": 21.2
+  },
+  {
+   "idx": 2,
+   "wave": 12,
+   "cost": 650,
+   "t": "upgrade",
+   "cash": 1677,
+   "dt": 23.4
+  },
+  {
+   "idx": 3,
+   "wave": 12,
+   "cost": 650,
+   "t": "upgrade",
+   "cash": 1045,
+   "dt": 24.7
+  },
+  {
+   "cost": 3600,
+   "rot": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "tower": "EvolvedKingpin",
+   "y": 0.999998152256012,
+   "wave": 14,
+   "z": 11.156682014465332,
+   "t": "place",
+   "x": 10.215764999389648,
+   "dt": 3.1,
+   "cash": 3636
+  },
+  {
+   "idx": 9,
+   "wave": 14,
+   "name": "Unit 1",
+   "value": "Money Runner",
+   "t": "option",
+   "cash": 806,
+   "dt": 9.8
+  },
+  {
+   "idx": 7,
+   "wave": 14,
+   "cost": 750,
+   "t": "upgrade",
+   "cash": 1491,
+   "dt": 15
+  },
+  {
+   "idx": 9,
+   "wave": 14,
+   "cost": 1400,
+   "t": "upgrade",
+   "cash": 2813,
+   "dt": 22.1
+  },
+  {
+   "idx": 7,
+   "wave": 15,
+   "cost": 1100,
+   "t": "upgrade",
+   "cash": 2031,
+   "dt": 0.1
+  },
+  {
+   "cost": 9929,
+   "rot": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "tower": "EvolvedJuggernaut",
+   "y": 0.9999980926513672,
+   "wave": 16,
+   "z": 11.391382217407227,
+   "t": "place",
+   "x": 6.142881393432617,
+   "dt": 44.9,
+   "cash": 11611
+  },
+  {
+   "idx": 10,
+   "wave": 17,
+   "cost": 2800,
+   "t": "upgrade",
+   "cash": 3791,
+   "dt": 2.7
+  },
+  {
+   "idx": 10,
+   "wave": 17,
+   "cost": 7000,
+   "t": "upgrade",
+   "cash": 7099,
+   "dt": 22.7
+  },
+  {
+   "cost": 1337,
+   "rot": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "tower": "Military Base",
+   "y": 0.9999948740005493,
+   "wave": 18,
+   "z": 31.27313232421875,
+   "t": "place",
+   "x": 8.26041030883789,
+   "dt": 12.2,
+   "cash": 1763
+  },
+  {
+   "idx": 11,
+   "wave": 18,
+   "cost": 750,
+   "t": "upgrade",
+   "cash": 983,
+   "dt": 14.7
+  },
+  {
+   "cost": 5,
+   "rot": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "tower": "Military Base",
+   "y": 0.9999948740005493,
+   "wave": 18,
+   "z": 31.13737678527832,
+   "t": "place",
+   "x": 17.452472686767578,
+   "dt": 22.4,
+   "cash": 2701
+  },
+  {
+   "idx": 12,
+   "wave": 18,
+   "cost": 750,
+   "t": "upgrade",
+   "cash": 4136,
+   "dt": 23.7
+  },
+  {
+   "idx": 12,
+   "wave": 18,
+   "cost": 1100,
+   "t": "upgrade",
+   "cash": 4445,
+   "dt": 23.9
+  },
+  {
+   "idx": 6,
+   "wave": 19,
+   "cost": 1100,
+   "t": "upgrade",
+   "cash": 3104,
+   "dt": 0.5
+  },
+  {
+   "idx": 5,
+   "wave": 19,
+   "cost": 1100,
+   "t": "upgrade",
+   "cash": 2146,
+   "dt": 1.3
+  },
+  {
+   "idx": 11,
+   "wave": 19,
+   "cost": 1100,
+   "t": "upgrade",
+   "cash": 1431,
+   "dt": 3.2
+  },
+  {
+   "idx": 9,
+   "wave": 19,
+   "cost": 4000,
+   "t": "upgrade",
+   "cash": 5393,
+   "dt": 21.9
+  },
+  {
+   "idx": 9,
+   "wave": 19,
+   "name": "Unit 1",
+   "value": "Lackey",
+   "t": "option",
+   "cash": 4742,
+   "dt": 22.9
+  },
+  {
+   "idx": 7,
+   "wave": 20,
+   "cost": 3500,
+   "t": "upgrade",
+   "cash": 5092,
+   "dt": 1.5
+  },
+  {
+   "idx": 5,
+   "wave": 20,
+   "cost": 3500,
+   "t": "upgrade",
+   "cash": 7884,
+   "dt": 23.2
+  },
+  {
+   "idx": 6,
+   "wave": 21,
+   "cost": 3500,
+   "t": "upgrade",
+   "cash": 4674,
+   "dt": 1.2
+  },
+  {
+   "cost": 3539,
+   "rot": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "tower": "EvolvedKingpin",
+   "y": 0.9999976754188538,
+   "wave": 21,
+   "z": 14.115639686584473,
+   "t": "place",
+   "x": 9.284708023071289,
+   "dt": 15.4,
+   "cash": 6577
+  },
+  {
+   "idx": 13,
+   "wave": 21,
+   "cost": 1400,
+   "t": "upgrade",
+   "cash": 4144,
+   "dt": 17.2
+  },
+  {
+   "idx": 13,
+   "wave": 21,
+   "cost": 4000,
+   "t": "upgrade",
+   "cash": 6862,
+   "dt": 23.2
+  },
+  {
+   "cost": 4880,
+   "rot": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "tower": "EvolvedKingpin",
+   "y": 0.9999980926513672,
+   "wave": 22,
+   "z": 11.574005126953125,
+   "t": "place",
+   "x": 13.205680847167969,
+   "dt": 3.8,
+   "cash": 5162
+  },
+  {
+   "idx": 14,
+   "wave": 22,
+   "cost": 1400,
+   "t": "upgrade",
+   "cash": 1682,
+   "dt": 5
+  },
+  {
+   "idx": 14,
+   "wave": 22,
+   "cost": 4000,
+   "t": "upgrade",
+   "cash": 4844,
+   "dt": 9.8
+  },
+  {
+   "idx": 11,
+   "wave": 22,
+   "cost": 3500,
+   "t": "upgrade",
+   "cash": 5194,
+   "dt": 16.9
+  },
+  {
+   "idx": 12,
+   "wave": 22,
+   "cost": 3500,
+   "t": "upgrade",
+   "cash": 5789,
+   "dt": 22.8
+  },
+  {
+   "idx": 3,
+   "wave": 23,
+   "cost": 2400,
+   "t": "upgrade",
+   "cash": 3814,
+   "dt": 9.2
+  },
+  {
+   "idx": 2,
+   "wave": 23,
+   "cost": 2400,
+   "t": "upgrade",
+   "cash": 3034,
+   "dt": 11.2
+  },
+  {
+   "idx": 8,
+   "wave": 23,
+   "cost": 2400,
+   "t": "upgrade",
+   "cash": 4054,
+   "dt": 13.7
+  },
+  {
+   "idx": 6,
+   "wave": 24,
+   "cost": 15000,
+   "t": "upgrade",
+   "cash": 16135,
+   "dt": 13.8
+  },
+  {
+   "idx": 10,
+   "wave": 25,
+   "cost": 17200,
+   "t": "upgrade",
+   "cash": 20455,
+   "dt": 25
+  },
+  {
+   "idx": 7,
+   "wave": 26,
+   "cost": 15000,
+   "t": "upgrade",
+   "cash": 16540,
+   "dt": 19.5
+  },
+  {
+   "idx": 7,
+   "wave": 27,
+   "name": "Airstrike",
+   "t": "ability",
+   "cash": 14082,
+   "dt": 4
+  },
+  {
+   "idx": 14,
+   "wave": 27,
+   "cost": 6000,
+   "t": "upgrade",
+   "cash": 15702,
+   "dt": 6.8
+  },
+  {
+   "idx": 9,
+   "wave": 27,
+   "cost": 6000,
+   "t": "upgrade",
+   "cash": 12197,
+   "dt": 8.8
+  },
+  {
+   "idx": 14,
+   "path": 1,
+   "cost": 7250,
+   "cash": 8042,
+   "t": "upgrade",
+   "wave": 27,
+   "dt": 17.4
+  },
+  {
+   "idx": 14,
+   "wave": 27,
+   "name": "Bounty",
+   "t": "ability",
+   "cash": 9080,
+   "dt": 25.5
+  },
+  {
+   "idx": 14,
+   "path": 1,
+   "cost": 16500,
+   "cash": 18895,
+   "t": "upgrade",
+   "wave": 27,
+   "dt": 32.6
+  },
+  {
+   "cost": 3600,
+   "rot": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "tower": "EvolvedKingpin",
+   "y": 0.9999990463256836,
+   "wave": 27,
+   "z": 5.746246814727783,
+   "t": "place",
+   "x": -4.704894065856934,
+   "dt": 44.6,
+   "cash": 15455
+  },
+  {
+   "idx": 15,
+   "wave": 27,
+   "cost": 1400,
+   "t": "upgrade",
+   "cash": 11855,
+   "dt": 45.9
+  },
+  {
+   "idx": 15,
+   "wave": 27,
+   "cost": 4000,
+   "t": "upgrade",
+   "cash": 12515,
+   "dt": 46.8
+  },
+  {
+   "idx": 15,
+   "wave": 27,
+   "cost": 6000,
+   "t": "upgrade",
+   "cash": 8575,
+   "dt": 47.6
+  },
+  {
+   "idx": 9,
+   "path": 2,
+   "cost": 7250,
+   "cash": 19682,
+   "t": "upgrade",
+   "wave": 28,
+   "dt": 12.6
+  },
+  {
+   "idx": 9,
+   "wave": 28,
+   "name": "Unit 1",
+   "value": "Bouncer",
+   "t": "option",
+   "cash": 12142,
+   "dt": 18.8
+  },
+  {
+   "idx": 9,
+   "wave": 28,
+   "name": "Unit 2",
+   "value": "Bouncer",
+   "t": "option",
+   "cash": 13642,
+   "dt": 19.4
+  },
+  {
+   "idx": 9,
+   "wave": 28,
+   "name": "Unit 3",
+   "value": "Bouncer",
+   "t": "option",
+   "cash": 14602,
+   "dt": 20
+  },
+  {
+   "idx": 15,
+   "path": 1,
+   "cost": 7250,
+   "cash": 19494,
+   "t": "upgrade",
+   "wave": 28,
+   "dt": 25.9
+  },
+  {
+   "idx": 15,
+   "path": 1,
+   "cost": 16500,
+   "cash": 17012,
+   "t": "upgrade",
+   "wave": 28,
+   "dt": 31.6
+  },
+  {
+   "cash": 512,
+   "t": "skip",
+   "wave": 28,
+   "dt": 38.9
+  },
+  {
+   "idx": 13,
+   "wave": 28,
+   "cost": 6000,
+   "t": "upgrade",
+   "cash": 6287,
+   "dt": 41.8
+  },
+  {
+   "idx": 7,
+   "wave": 29,
+   "name": "Airstrike",
+   "t": "ability",
+   "cash": 6527,
+   "dt": 13.7
+  },
+  {
+   "idx": 6,
+   "wave": 29,
+   "name": "Airstrike",
+   "t": "ability",
+   "cash": 6085,
+   "dt": 15.7
+  },
+  {
+   "idx": 13,
+   "path": 2,
+   "cost": 7250,
+   "cash": 15887,
+   "t": "upgrade",
+   "wave": 29,
+   "dt": 21.5
+  },
+  {
+   "idx": 13,
+   "wave": 29,
+   "name": "Unit 2",
+   "value": "Bouncer",
+   "t": "option",
+   "cash": 12545,
+   "dt": 23.7
+  },
+  {
+   "idx": 13,
+   "wave": 29,
+   "name": "Unit 3",
+   "value": "Bouncer",
+   "t": "option",
+   "cash": 13945,
+   "dt": 24.4
+  },
+  {
+   "idx": 13,
+   "wave": 29,
+   "name": "Unit 1",
+   "value": "Bouncer",
+   "t": "option",
+   "cash": 15944,
+   "dt": 25.2
+  },
+  {
+   "idx": 1,
+   "wave": 30,
+   "cost": 7000,
+   "t": "upgrade",
+   "cash": 26935,
+   "dt": 4.7
+  },
+  {
+   "idx": 5,
+   "wave": 30,
+   "cost": 15000,
+   "t": "upgrade",
+   "cash": 23060,
+   "dt": 9.8
+  },
+  {
+   "idx": 12,
+   "wave": 30,
+   "cost": 15000,
+   "t": "upgrade",
+   "cash": 18135,
+   "dt": 18.3
+  },
+  {
+   "idx": 11,
+   "wave": 30,
+   "cost": 15000,
+   "t": "upgrade",
+   "cash": 15405,
+   "dt": 27.2
+  },
+  {
+   "idx": 13,
+   "path": 2,
+   "cost": 16500,
+   "cash": 34715,
+   "t": "upgrade",
+   "wave": 30,
+   "dt": 58
+  },
+  {
+   "idx": 9,
+   "path": 2,
+   "cost": 16500,
+   "cash": 39152,
+   "t": "upgrade",
+   "wave": 31,
+   "dt": 21.6
+  },
+  {
+   "idx": 10,
+   "path": 1,
+   "cost": 35000,
+   "cash": 37340,
+   "t": "upgrade",
+   "wave": 31,
+   "dt": 36
+  },
+  {
+   "idx": 5,
+   "wave": 32,
+   "cost": 37500,
+   "t": "upgrade",
+   "cash": 46110,
+   "dt": 13.9
+  },
+  {
+   "idx": 5,
+   "wave": 32,
+   "name": "Airstrike",
+   "t": "ability",
+   "cash": 11490,
+   "dt": 15.9
+  },
+  {
+   "idx": 12,
+   "wave": 32,
+   "cost": 37500,
+   "t": "upgrade",
+   "cash": 37520,
+   "dt": 31.3
+  },
+  {
+   "idx": 7,
+   "wave": 32,
+   "cost": 37500,
+   "t": "upgrade",
+   "cash": 39482,
+   "dt": 64.9
+  },
+  {
+   "idx": 6,
+   "wave": 33,
+   "name": "Airstrike",
+   "t": "ability",
+   "cash": 6644,
+   "dt": 6.7
+  },
+  {
+   "idx": 7,
+   "wave": 33,
+   "name": "Airstrike",
+   "t": "ability",
+   "cash": 10404,
+   "dt": 9.3
+  },
+  {
+   "idx": 14,
+   "path": 1,
+   "cost": 38500,
+   "cash": 48936,
+   "t": "upgrade",
+   "wave": 33,
+   "dt": 29.7
+  },
+  {
+   "idx": 6,
+   "wave": 33,
+   "cost": 37500,
+   "t": "upgrade",
+   "cash": 43288,
+   "dt": 40.2
+  },
+  {
+   "idx": 10,
+   "path": 1,
+   "cost": 60000,
+   "cash": 61266,
+   "t": "upgrade",
+   "wave": 34,
+   "dt": 15.8
+  },
+  {
+   "idx": 11,
+   "wave": 35,
+   "cost": 37500,
+   "t": "upgrade",
+   "cash": 59186,
+   "dt": 2.1
+  },
+  {
+   "idx": 7,
+   "wave": 35,
+   "name": "Airstrike",
+   "t": "ability",
+   "cash": 30300,
+   "dt": 7.8
+  },
+  {
+   "idx": 6,
+   "wave": 35,
+   "name": "Airstrike",
+   "t": "ability",
+   "cash": 52107,
+   "dt": 11.8
+  },
+  {
+   "idx": 5,
+   "wave": 35,
+   "name": "Airstrike",
+   "t": "ability",
+   "cash": 62400,
+   "dt": 13
+  },
+  {
+   "idx": 11,
+   "wave": 35,
+   "name": "Airstrike",
+   "t": "ability",
+   "cash": 61960,
+   "dt": 13.9
+  },
+  {
+   "idx": 12,
+   "wave": 35,
+   "name": "Airstrike",
+   "t": "ability",
+   "cash": 68608,
+   "dt": 14.7
+  },
+  {
+   "idx": 10,
+   "path": 1,
+   "cost": 95000,
+   "cash": 111418,
+   "t": "upgrade",
+   "wave": 35,
+   "dt": 28.6
+  },
+  {
+   "idx": 15,
+   "path": 1,
+   "cost": 38500,
+   "cash": 44499,
+   "t": "upgrade",
+   "wave": 35,
+   "dt": 47.7
+  }
+ ],
+ "name": "фарм на меха базу",
+ "author": "pipo44poip",
+ "uploadedAt": "2026-12-02T15:25:20.992Z"
+}
