@@ -1,6 +1,31 @@
 {
  "items": [
   {
+   "file": "farm-na-meha-bazu-mx68uz9k.json",
+   "name": "фарм на меха базу",
+   "hash": "4acd074f45e2a231",
+   "map": "Tropical Industries",
+   "difficulty": "",
+   "mode": "",
+   "towers": [
+    "Engineer",
+    "Cowboy",
+    "Military Base",
+    "EvolvedJuggernaut",
+    "EvolvedKingpin"
+   ],
+   "actions": 77,
+   "author": "pipo44poip",
+   "ts": "2026-12-02T14:51:46.568Z",
+   "stars": 0,
+   "raters": [],
+   "own": [
+    "8b6ea8e560a9e07b",
+    "57236f0ce12c0b9f"
+   ],
+   "autoSkip": true
+  },
+  {
    "file": "olo-mx56cyws.json",
    "name": "Olo",
    "hash": "364da483ef110823",
