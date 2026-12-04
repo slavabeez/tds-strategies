@@ -227,8 +227,10 @@
    "actions": 258,
    "author": "andftewREAL",
    "ts": "2026-11-26T16:43:35.337Z",
-   "stars": 0,
-   "raters": [],
+   "stars": 1,
+   "raters": [
+    "a3e4f3b45c"
+   ],
    "earn": {
     "rate": 2060,
     "cur": "coin",
