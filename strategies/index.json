@@ -1,6 +1,31 @@
 {
  "items": [
   {
+   "file": "farm-gemov-na-meha-bazu-mx95w6cu.json",
+   "name": "фарм гемов + на меха базу",
+   "hash": "882d074d5fbf9073",
+   "map": "Wretched Front",
+   "difficulty": "Easy",
+   "mode": "hardcore",
+   "towers": [
+    "Farm",
+    "Boomerang",
+    "Freezer",
+    "Crook Boss",
+    "Military Base"
+   ],
+   "actions": 100,
+   "author": "pipo44poip",
+   "ts": "2026-12-04T15:52:02.094Z",
+   "stars": 0,
+   "raters": [],
+   "own": [
+    "8b6ea8e560a9e07b",
+    "57236f0ce12c0b9f"
+   ],
+   "autoSkip": true
+  },
+  {
    "file": "farm-na-meha-bazu-mx6a25ls.json",
    "name": "фарм на меха базу",
    "hash": "3c4a37e6f4a452db",
