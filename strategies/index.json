@@ -26,31 +26,6 @@
    "autoSkip": true
   },
   {
-   "file": "farm-na-meha-bazu-mx6a25ls.json",
-   "name": "фарм на меха базу",
-   "hash": "3c4a37e6f4a452db",
-   "map": "Crossroads",
-   "difficulty": "Molten",
-   "mode": "survival",
-   "towers": [
-    "Boomerang",
-    "Cowboy",
-    "Military Base",
-    "EvolvedKingpin",
-    "EvolvedJuggernaut"
-   ],
-   "actions": 106,
-   "author": "pipo44poip",
-   "ts": "2026-12-02T15:25:20.992Z",
-   "stars": 0,
-   "raters": [],
-   "own": [
-    "8b6ea8e560a9e07b",
-    "57236f0ce12c0b9f"
-   ],
-   "autoSkip": true
-  },
-  {
    "file": "farm-na-meha-bazu-mx68uz9k.json",
    "name": "фарм на меха базу",
    "hash": "4acd074f45e2a231",
