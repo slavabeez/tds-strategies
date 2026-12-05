@@ -121,8 +121,10 @@
    "actions": 203,
    "author": "Vallvisfg",
    "ts": "2026-11-29T10:44:31.976Z",
-   "stars": 0,
-   "raters": [],
+   "stars": 1,
+   "raters": [
+    "a3e4f3b45c"
+   ],
    "own": [
     "935e88d220dbdaba",
     "3abeec22e3f96b30"
