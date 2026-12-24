@@ -1,31 +1,6 @@
 {
  "items": [
   {
-   "file": "mecha-base-my1k5yvy.json",
-   "name": "mecha base",
-   "hash": "b346280963f6f914",
-   "map": "Retro Crossroads",
-   "difficulty": "Fallen",
-   "mode": "survival",
-   "towers": [
-    "Cowboy",
-    "Pyromancer",
-    "DJ Booth",
-    "Military Base",
-    "Minigunner"
-   ],
-   "actions": 98,
-   "author": "toxconcert",
-   "ts": "2026-12-24T12:49:06.526Z",
-   "stars": 0,
-   "raters": [],
-   "own": [
-    "57abc3b249270a7f",
-    "6b24e1393abf9160"
-   ],
-   "autoSkip": true
-  },
-  {
    "file": "farm-gemov-na-meha-bazu-mx95w6cu.json",
    "name": "фарм гемов + на меха базу",
    "hash": "882d074d5fbf9073",
