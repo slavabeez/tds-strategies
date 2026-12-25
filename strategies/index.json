@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "file": "farm-my3avjby.json",
+   "name": "ФАРМ",
+   "hash": "e950fd09a9dc549e",
+   "map": "Chess Board",
+   "difficulty": "Casual",
+   "mode": "survival",
+   "towers": [
+    "Brawler",
+    "Military Base",
+    "Commander",
+    "Mercenary Base"
+   ],
+   "actions": 84,
+   "author": "SFD123",
+   "ts": "2026-12-25T18:04:35.614Z",
+   "stars": 0,
+   "raters": [],
+   "own": [
+    "8f62af373cc7f192",
+    "9e49f36081847d29"
+   ],
+   "autoSkip": false
+  },
+  {
    "file": "farm-gemov-na-meha-bazu-mx95w6cu.json",
    "name": "фарм гемов + на меха базу",
    "hash": "882d074d5fbf9073",
