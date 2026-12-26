@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "file": "opyt-dlya-militarki-my45p0io.json",
+   "name": "опыт для милитарки",
+   "hash": "31a4cc8832095819",
+   "map": "Chess Board",
+   "difficulty": "Casual",
+   "mode": "survival",
+   "towers": [
+    "Brawler",
+    "Military Base",
+    "Mercenary Base"
+   ],
+   "actions": 60,
+   "author": "SFD123",
+   "ts": "2026-12-26T08:27:19.392Z",
+   "stars": 0,
+   "raters": [],
+   "own": [
+    "8f62af373cc7f192",
+    "9e49f36081847d29"
+   ],
+   "autoSkip": true
+  },
+  {
    "file": "farm-my3avjby.json",
    "name": "ФАРМ",
    "hash": "e950fd09a9dc549e",
