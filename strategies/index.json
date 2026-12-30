@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "file": "farm-mya2ded7.json",
+   "name": "фарм",
+   "hash": "b18afbeadc24110c",
+   "map": "Wrecked Battlefield",
+   "difficulty": "Intermediate",
+   "mode": "survival",
+   "towers": [
+    "Brawler",
+    "Military Base",
+    "Mercenary Base"
+   ],
+   "actions": 92,
+   "author": "SFD123",
+   "ts": "2026-12-30T11:40:55.675Z",
+   "stars": 0,
+   "raters": [],
+   "own": [
+    "8f62af373cc7f192",
+    "9e49f36081847d29"
+   ],
+   "autoSkip": false
+  },
+  {
    "file": "opyt-dlya-militarki-my45p0io.json",
    "name": "опыт для милитарки",
    "hash": "31a4cc8832095819",
