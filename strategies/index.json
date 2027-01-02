@@ -1,6 +1,31 @@
 {
  "items": [
   {
+   "file": "farm-lvl-myeishgc.json",
+   "name": "ФАРМ ЛВЛ",
+   "hash": "5acb0b6278be62c2",
+   "map": "Spring Fever",
+   "difficulty": "Molten",
+   "mode": "survival",
+   "towers": [
+    "Ace Pilot",
+    "Mercenary Base",
+    "EvolvedMechaBase",
+    "EvolvedJuggernaut",
+    "Commander"
+   ],
+   "actions": 156,
+   "author": "SFD123",
+   "ts": "2027-01-02T14:31:38.076Z",
+   "stars": 0,
+   "raters": [],
+   "own": [
+    "8f62af373cc7f192",
+    "9e49f36081847d29"
+   ],
+   "autoSkip": false
+  },
+  {
    "file": "farm-mya2ded7.json",
    "name": "фарм",
    "hash": "b18afbeadc24110c",
