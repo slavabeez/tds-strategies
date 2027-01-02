@@ -23,7 +23,13 @@
     "8f62af373cc7f192",
     "9e49f36081847d29"
    ],
-   "autoSkip": false
+   "autoSkip": false,
+   "earn": {
+    "rate": 2500,
+    "cur": "coin",
+    "win": true,
+    "seconds": 1368
+   }
   },
   {
    "file": "farm-mya2ded7.json",
